@@ -1,4 +1,4 @@
-PlateUp 🍽️
+PlateUp 
 ==========
 
 PlateUp is a simple cooking website built as a full-stack college project.
